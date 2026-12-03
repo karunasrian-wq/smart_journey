@@ -1,0 +1,78 @@
+
+.contacts-container {
+  background: white;
+  padding: 25px;
+  margin-top: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.contacts-container h2 {
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.contacts-container p {
+  color: #64748b;
+}
+
+.contact-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 22px 0;
+}
+
+.contact-form input {
+  flex: 1;
+  min-width: 160px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+}
+
+.contact-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.contact-table-wrapper {
+  overflow-x: auto;
+}
+
+.contact-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.contact-table th,
+.contact-table td {
+  padding: 13px;
+  border-bottom: 1px solid #e2e8f0;
+  text-align: left;
+}
+
+.contact-table th {
+  background: #eff6ff;
+  color: #1e3a8a;
+}
+
+.delete-contact {
+  background: #dc2626;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.contact-message {
+  margin: 12px 0;
+  color: #059669;
+  font-weight: 600;
+}

@@ -1,0 +1,307 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+.dashboard {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.sidebar {
+  width: 250px;
+  min-width: 250px;
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+  padding: 25px 18px;
+}
+
+.sidebar h2 {
+  font-size: 21px;
+  margin-bottom: 35px;
+}
+
+.menu-title {
+  color: #94a3b8;
+  margin-bottom: 15px;
+  font-size: 12px;
+}
+
+.sidebar a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  color: #cbd5e1;
+  text-decoration: none;
+}
+
+.sidebar a.active,
+.sidebar a:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.main-content {
+  flex: 1;
+  min-width: 0;
+  padding: 30px;
+}
+
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.topbar p {
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.profile {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.welcome {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px;
+  border-radius: 15px;
+  color: white;
+  background: linear-gradient(120deg, #2563eb, #0f766e);
+  margin-bottom: 25px;
+}
+
+.welcome h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+.stats {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 18px;
+  margin-bottom: 25px;
+}
+
+.stat-card,
+.panel {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px #0000000d;
+}
+
+.stat-card h3 {
+  font-size: 15px;
+  margin: 12px 0;
+}
+
+.stat-card h1 {
+  color: #0f172a;
+  font-size: 30px;
+}
+
+.stat-card p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.stat-card .safe {
+  color: #059669;
+  font-size: 25px;
+}
+
+.content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 20px;
+}
+
+.panel h2 {
+  margin-bottom: 18px;
+  color: #1e293b;
+}
+
+.map-placeholder {
+  height: 300px;
+  background: #e2e8f0;
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  color: #475569;
+}
+
+.tracking-buttons {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.tracking-buttons button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.tracking-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.tracking-buttons .stop-button {
+  background: #dc2626;
+}
+
+.live-map {
+  width: 100%;
+  height: 300px;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.coordinates {
+  margin-top: 15px;
+  padding: 12px;
+  background: #eff6ff;
+  border-radius: 8px;
+  color: #1e40af;
+  line-height: 1.8;
+}
+
+.gps-error {
+  color: #dc2626;
+  margin-bottom: 12px;
+}
+
+.response {
+  text-align: center;
+  padding: 35px 10px;
+  color: #64748b;
+}
+
+.response h3 {
+  color: #1e293b;
+  margin: 15px 0;
+}
+
+@media (max-width: 900px) {
+  .stats {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .sidebar {
+    width: 75px;
+    min-width: 75px;
+    padding: 15px 8px;
+  }
+
+  .sidebar h2,
+  .menu-title,
+  .sidebar a {
+    font-size: 0;
+  }
+
+  .sidebar a {
+    justify-content: center;
+  }
+
+  .main-content {
+    padding: 15px;
+  }
+
+  .stats {
+    grid-template-columns: 1fr;
+  }
+
+  .welcome h1 {
+    font-size: 22px;
+  }
+}
+
+/* Journey History Styling */
+
+.journey-history {
+  background: #ffffff;
+  padding: 25px;
+  margin: 25px 0;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+  overflow: hidden;
+}
+
+.journey-history h2 {
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+.journey-history p {
+  color: #64748b;
+  margin-bottom: 20px;
+}
+
+.journey-history table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 750px;
+}
+
+.journey-history th {
+  background: #1e3a8a;
+  color: white;
+  padding: 14px;
+  text-align: left;
+}
+
+.journey-history td {
+  padding: 14px;
+  border-bottom: 1px solid #e2e8f0;
+  color: #334155;
+}
+
+.journey-history tbody tr:hover {
+  background: #eff6ff;
+}
+
+.status-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-transform: capitalize;
+}
+
+.status-badge.completed {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.active {
+  background: #ffedd5;
+  color: #c2410c;
+}
